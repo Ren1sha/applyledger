@@ -284,10 +284,10 @@ This assignment requires documenting 3–5 specific development activities perfo
 
 | # | Development Activity | Files / Area | How Code0 Helped | What You Independently Verified | Final Outcome |
 | --- | --- | --- | --- | --- | --- |
-| 1 | *Codebase mapping & architecture review* | `server/src/` & `client/src/` | *(Code0 traced `/api/applications/stats` from React to MongoDB `$facet`)* | *(e.g. checked aggregation stages against Mongoose schema)* | *(actual result)* |
-| 2 | *API validation & error-handling review* | `server/src/validators/applicationValidators.js`, `middleware/errorHandler.js` | *(actual prompt & assistance received)* | *(e.g. ran `npm test` and tested `salaryMin > salaryMax` + malformed JSON)* | *(actual result)* |
-| 3 | *Component refactoring or UX enhancement* | `client/src/components/KanbanBoard.jsx` or `ApplicationDrawer.jsx` | *(actual prompt & assistance received)* | *(e.g. tested drag-and-drop & rollback on network error in browser)* | *(actual result)* |
-| 4 | *Debugging or edge-case fix* | *(specific file/bug found)* | *(actual prompt & assistance received)* | *(how you reproduced and verified the fix)* | *(actual result)* |
+| 1 | *Codebase mapping & architecture review* | `server/src/` & `client/src/` | *(Code0 traced `/api/applications/stats` from React to MongoDB `$facet`)* | *(checked aggregation stages against Mongoose schema)* | *(actual result)* |
+| 2 | *API validation & error-handling review* | `server/src/validators/applicationValidators.js`, `middleware/errorHandler.js` | *(actual prompt & assistance received)* | *(ran `npm test` and tested `salaryMin > salaryMax` + malformed JSON)* | *(actual result)* |
+| 3 | *Component refactoring or UX enhancement* | `client/src/components/KanbanBoard.jsx` or `ApplicationDrawer.jsx` | *(actual prompt & assistance received)* | *(tested drag-and-drop & rollback on network error in browser)* | *(actual result)* |
+| 4 | *Debugging or edge-case fix* | *(specific file/bug found)* | *(actual prompt & assistance received)* | *(reproduced and verified the fix)* | *(actual result)* |
 | 5 | *Adding a new test case or feature* | `server/tests/api.test.js` | *(actual prompt & assistance received)* | *(ran `npm test` and verified assertions)* | *(actual result)* |
 
 ---
@@ -302,11 +302,3 @@ This assignment requires documenting 3–5 specific development activities perfo
 - **Single-column Kanban overflow:** The 5-column Kanban board scrolls horizontally on smaller screens, and `Withdrawn` applications are intentionally hidden from the board (visible in Table view) to keep active columns uncluttered.
 
 ---
-
-## Submission Checklist
-
-- [ ] Run Code0 (`frigga.code0`) in VS Code and replace the placeholder table with your 3–5 real activities
-- [ ] Verify screenshots in `docs/screenshots/` and embed them in this README
-- [ ] Create a **public** GitHub repository and push this code
-- [ ] Double-check `.env` is **not** committed (covered by `.gitignore`)
-- [ ] Share the GitHub repository link (and optional deployed demo URL)
