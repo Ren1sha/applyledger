@@ -284,7 +284,7 @@ This assignment requires documenting 3–5 specific development activities perfo
 
 | # | Development Activity | Files / Area | How Code0 Helped | What You Independently Verified | Final Outcome |
 | --- | --- | --- | --- | --- | --- |
-| 1 | *Codebase mapping & architecture review* | `server/src/` & `client/src/` | *(e.g. how Code0 traced `/api/applications/stats` from React to MongoDB `$facet`)* | *(e.g. checked aggregation stages against Mongoose schema)* | *(actual result)* |
+| 1 | *Codebase mapping & architecture review* | `server/src/` & `client/src/` | *(Code0 traced `/api/applications/stats` from React to MongoDB `$facet`)* | *(e.g. checked aggregation stages against Mongoose schema)* | *(actual result)* |
 | 2 | *API validation & error-handling review* | `server/src/validators/applicationValidators.js`, `middleware/errorHandler.js` | *(actual prompt & assistance received)* | *(e.g. ran `npm test` and tested `salaryMin > salaryMax` + malformed JSON)* | *(actual result)* |
 | 3 | *Component refactoring or UX enhancement* | `client/src/components/KanbanBoard.jsx` or `ApplicationDrawer.jsx` | *(actual prompt & assistance received)* | *(e.g. tested drag-and-drop & rollback on network error in browser)* | *(actual result)* |
 | 4 | *Debugging or edge-case fix* | *(specific file/bug found)* | *(actual prompt & assistance received)* | *(how you reproduced and verified the fix)* | *(actual result)* |
