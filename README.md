@@ -280,7 +280,7 @@ This assignment requires documenting 3–5 specific development activities perfo
 2. Open the `applyledger/` folder and let CodeZero index the codebase (`server/` and `client/`).
 3. Perform 3–5 real activities below, inspect the suggestions critically, verify with `npm test` / browser testing, and record the true outcomes.
 
-### Suggested Activities to Document (Fill In With Real Notes)
+### specific tasks where you used Code0 during development
 
 | # | Development Activity | Files / Area | How Code0 Helped | What You Independently Verified | Final Outcome |
 | --- | --- | --- | --- | --- | --- |
